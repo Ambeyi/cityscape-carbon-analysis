@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 206">
+<title>Share of total carbon footprint variation</title>
+<rect width="680" height="206" fill="#f5f8fa"/>
+<g font-family="sans-serif" fill="#18354b">
+<text x="24" y="34" font-size="21">Share of total variation</text>
+<text x="24" y="85" font-size="16">Within groups</text>
+<rect x="171" y="65" width="400" height="28" fill="#dfe6eb"/>
+<rect x="171" y="65" width="328.0849424508696" height="28" fill="#006c68"/>
+<text x="650" y="85" text-anchor="end" font-size="17">82.02%</text>
+<text x="24" y="149" font-size="16">Between groups</text>
+<rect x="171" y="129" width="400" height="28" fill="#dfe6eb"/>
+<rect x="171" y="129" width="71.91505754913038" height="28" fill="#a44a20"/>
+<text x="650" y="149" text-anchor="end" font-size="17">17.98%</text>
+</g></svg>
